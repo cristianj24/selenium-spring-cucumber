@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuite tests="4" failures="2" name="CucumberTest" time="277.018" errors="0" skipped="0">
+  <properties>
+    <property name="idea.version" value="2021.3.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="cucumber.options" value="--tags &apos;@run&apos;"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="maven.multiModuleProjectDirectory" value="D:\Curso Creación Framework con Selenium, Spring y Cucumber"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="guice.disable.misplaced.annotation.check" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="user.script" value=""/>
+    <property name="user.country" value="PE"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="user.dir" value="D:\Curso Creación Framework con Selenium, Spring y Cucumber"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.io.tmpdir" value="C:\Users\crist\AppData\Local\Temp\"/>
+    <property name="line.separator" value="
+"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="user.variant" value=""/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\plugins\maven\lib\maven-event-listener.jar"/>
+    <property name="classworlds.conf" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\plugins\maven\lib\maven3\bin\m2.conf"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Git\cmd;C:\allure-2.13.9\bin;C:\Users\crist\AppData\Local\Android\Sdk\platform-tools;C:\Users\crist\AppData\Local\Android\Sdk\tools;C:\maven\apache-maven-3.9.11\bin;C:\gradle\gradle-8.14.3\bin;C:\Program Files\kube;C:\Program Files\Java\jdk-11.0.14\bin;;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files (x86)\Micro Focus\LoadRunner\bin\Silk\Silk Performer 21.0;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\k6\;C:\Users\crist\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\crist\AppData\Local\Programs\Python\Python312\;C:\Users\crist\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\crist\AppData\Local\Programs\Python\Python39\;C:\Users\crist\AppData\Local\Microsoft\WindowsApps;C:\Users\crist\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\PyCharm Community Edition 2021.2.2\bin;;C:\maven\apache-maven-3.6.3\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\bin;;C:\Program Files\Java\jdk-11.0.14\bin;C:\gradle\gradle-8.14.3\bin;C:\Users\crist\AppData\Local\Programs\oh-my-posh\bin;C:\Users\crist\AppData\Roaming\npm;C:\Program Files\Tesseract-OCR;C:\Program Files\poppler-0.68.0\bin;;."/>
+    <property name="maven.conf" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\plugins\maven\lib\maven3/conf"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="java.class.version" value="61.0"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="os.version" value="10.0"/>
+    <property name="user.home" value="C:\Users\crist"/>
+    <property name="user.timezone" value="America/Lima"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.specification.version" value="17"/>
+    <property name="user.name" value="crist"/>
+    <property name="java.class.path" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\plugins\maven\lib\maven3\boot\plexus-classworlds-2.6.0.jar;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\plugins\maven\lib\maven3\boot\plexus-classworlds.license"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="sun.java.command" value="org.codehaus.classworlds.Launcher -Didea.version=2021.3.1 --offline clean test -Denvironment=dev -Dcucumber.options=--tags &apos;@run&apos;"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="environment" value="dev"/>
+    <property name="maven.home" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2021.3.1\plugins\maven\lib\maven3"/>
+    <property name="file.separator" value="\"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+  </properties>
+  <testcase classname="Client sign up" name="client sign up successfully" time="66.916"/>
+  <testcase classname="Client sign up" name="client sign up failed" time="87.079">
+    <failure message="expected:&lt;[fals]e&gt; but was:&lt;[tru]e&gt;" type="org.junit.ComparisonFailure">org.junit.ComparisonFailure: expected:&lt;[fals]e&gt; but was:&lt;[tru]e&gt;
+	at com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created(SignUpStepDefs.java:48)
+	at ✽.he should be told that the account was not created(file:///D:/Curso%20Creación%20Framework%20con%20Selenium,%20Spring%20y%20Cucumber/src/test/resources/features/signup.feature:12)
+</failure>
+    <system-out>
+Scenario: client sign up failed                           &amp;#27;[90m# src/test/resources/features/signup.feature:9&amp;#27;[0m
+  &amp;#27;[32mGiven &amp;#27;[0m&amp;#27;[32mPepito wants to have an account&amp;#27;[0m                   &amp;#27;[90m# com.mesaj.app.stepdefinitions.SignUpStepDefs.pepito_wants_to_have_an_account()&amp;#27;[0m
+  &amp;#27;[32mWhen &amp;#27;[0m&amp;#27;[32mhe sends required information to get the account&amp;#27;[0m   &amp;#27;[90m# com.mesaj.app.stepdefinitions.SignUpStepDefs.he_sends_required_information_to_get_the_account()&amp;#27;[0m
+  &amp;#27;[31mThen &amp;#27;[0m&amp;#27;[31mhe should be told that the account was not created&amp;#27;[0m &amp;#27;[90m# com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created()&amp;#27;[0m
+      &amp;#27;[31morg.junit.ComparisonFailure: expected:&lt;[fals]e&gt; but was:&lt;[tru]e&gt;
+	at com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created(SignUpStepDefs.java:48)
+	at ✽.he should be told that the account was not created(file:///D:/Curso%20Creación%20Framework%20con%20Selenium,%20Spring%20y%20Cucumber/src/test/resources/features/signup.feature:12)
+&amp;#27;[0m
+</system-out>
+  </testcase>
+  <testcase classname="Client sign up" name="client sign up successfully 2" time="65.226"/>
+  <testcase classname="Client sign up" name="client sign up failed 2" time="57.797">
+    <failure message="expected:&lt;[fals]e&gt; but was:&lt;[tru]e&gt;" type="org.junit.ComparisonFailure">org.junit.ComparisonFailure: expected:&lt;[fals]e&gt; but was:&lt;[tru]e&gt;
+	at com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created(SignUpStepDefs.java:48)
+	at ✽.he should be told that the account was not created(file:///D:/Curso%20Creación%20Framework%20con%20Selenium,%20Spring%20y%20Cucumber/src/test/resources/features/signup.feature:22)
+</failure>
+    <system-out>
+Scenario: client sign up failed 2                         &amp;#27;[90m# src/test/resources/features/signup.feature:19&amp;#27;[0m
+  &amp;#27;[32mGiven &amp;#27;[0m&amp;#27;[32mPepito wants to have an account&amp;#27;[0m                   &amp;#27;[90m# com.mesaj.app.stepdefinitions.SignUpStepDefs.pepito_wants_to_have_an_account()&amp;#27;[0m
+  &amp;#27;[32mWhen &amp;#27;[0m&amp;#27;[32mhe sends required information to get the account&amp;#27;[0m   &amp;#27;[90m# com.mesaj.app.stepdefinitions.SignUpStepDefs.he_sends_required_information_to_get_the_account()&amp;#27;[0m
+  &amp;#27;[31mThen &amp;#27;[0m&amp;#27;[31mhe should be told that the account was not created&amp;#27;[0m &amp;#27;[90m# com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created()&amp;#27;[0m
+      &amp;#27;[31morg.junit.ComparisonFailure: expected:&lt;[fals]e&gt; but was:&lt;[tru]e&gt;
+	at com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created(SignUpStepDefs.java:48)
+	at ✽.he should be told that the account was not created(file:///D:/Curso%20Creación%20Framework%20con%20Selenium,%20Spring%20y%20Cucumber/src/test/resources/features/signup.feature:22)
+&amp;#27;[0m
+</system-out>
+  </testcase>
+</testsuite>

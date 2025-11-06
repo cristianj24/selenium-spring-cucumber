@@ -1,0 +1,30 @@
+Forzar la instalación dependencias : mvn clean install -U
+Revisar : Dependency Inversión Principle
+Ejecutar Test: mvn clean test -Denvironment=dev
+
+Elascsearch y kibakana => Usando el patron Observer
+Elascsearch: Es una base de datos que recibe info y permite realizar querys
+kibakana : A partir de datos, podemos armar graficas y generar reportes en tiempo real
+1. Levantar docker-compose -up
+2. Ingresar a sus url locales
+3. Tener implementado el JLReoprte
+4. Agregar a cucumber report JLReporter
+
+Selenium grid : Permite ejecutar pruebas en multiples maquinas, navegadores y sistemas operativos
+
+Levantar selenium grid:
+Desactivar : remote.execution=true
+
+Manual :
+1. url:https://www.selenium.dev/documentation/grid/getting_started/
+2. Descargue el archivo de jar de Selenium Server desde la última versión (https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.31.0)
+3. Ejecutar en donde esta el jar => java -jar selenium-server-4.31.0.jar standalone
+4. Ingresar al navegador http://localhost:4444/ui/
+5. Registrar los nodos PW => java -jar selenium-server-4.31.0.jar node --hub http://localhost:4445
+
+Usando selenoid:
+
+1. pagina oficial https://aerokube.com/selenoid/latest/
+2. descargar la version https://github.com/aerokube/cm/releases/tag/1.8.8
+
+3. Configuration Manager  https://github.com/aerokube/cm/releases
