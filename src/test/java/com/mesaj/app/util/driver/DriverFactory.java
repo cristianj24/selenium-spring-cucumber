@@ -37,8 +37,10 @@ public class DriverFactory {
     private RemoteWebDriver getRemoteWebDriver(Browser browser) throws MalformedURLException {
         DesiredCapabilities capabilities = new DesiredCapabilities();
         capabilities.setBrowserName(browser.name());
-        capabilities.setCapability("enableVNC",true);
-        capabilities.setCapability("enableVideo",true);
-        return new RemoteWebDriver(URI.create(gridUrl).toURL(),capabilities);
+
+        //capabilities.setCapability("enableVNC", true);
+        //capabilities.setCapability("enableVideo", true);
+
+        return new RemoteWebDriver(URI.create(gridUrl).toURL(), capabilities);
     }
 }

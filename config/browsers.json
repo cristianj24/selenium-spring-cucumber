@@ -1,0 +1,12 @@
+{
+  "chrome": {
+    "default": "142.0.7444.60",
+    "versions": {
+      "142.0.7444.60": {
+        "image": "selenoid/chrome:90.0",
+        "port": "4444",
+        "path": "/wd/hub"
+      }
+    }
+  }
+}

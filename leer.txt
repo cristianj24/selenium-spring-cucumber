@@ -26,5 +26,4 @@ Usando selenoid:
 
 1. pagina oficial https://aerokube.com/selenoid/latest/
 2. descargar la version https://github.com/aerokube/cm/releases/tag/1.8.8
-
 3. Configuration Manager  https://github.com/aerokube/cm/releases

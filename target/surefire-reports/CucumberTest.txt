@@ -1,13 +1,13 @@
 -------------------------------------------------------------------------------
 Test set: CucumberTest
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 285.375 sec <<< FAILURE!
-client sign up failed(Client sign up)  Time elapsed: 87.079 sec  <<< FAILURE!
+Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 36.12 s <<< FAILURE! -- in CucumberTest
+Client sign up.client sign up failed -- Time elapsed: 7.385 s <<< FAILURE!
 org.junit.ComparisonFailure: expected:<[fals]e> but was:<[tru]e>
 	at com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created(SignUpStepDefs.java:48)
 	at ✽.he should be told that the account was not created(file:///D:/Curso%20Creación%20Framework%20con%20Selenium,%20Spring%20y%20Cucumber/src/test/resources/features/signup.feature:12)
 
-client sign up failed 2(Client sign up)  Time elapsed: 57.797 sec  <<< FAILURE!
+Client sign up.client sign up failed 2 -- Time elapsed: 6.965 s <<< FAILURE!
 org.junit.ComparisonFailure: expected:<[fals]e> but was:<[tru]e>
 	at com.mesaj.app.stepdefinitions.SignUpStepDefs.he_should_be_told_that_the_account_was_not_created(SignUpStepDefs.java:48)
 	at ✽.he should be told that the account was not created(file:///D:/Curso%20Creación%20Framework%20con%20Selenium,%20Spring%20y%20Cucumber/src/test/resources/features/signup.feature:22)
